@@ -85,31 +85,18 @@ Desarrollar una aplicación distribuida que permita implementar, evaluar y compa
 
 
 | Tecnología | Aplicación |
-
 |---|---|
-
 | Java JDK 17 | Lenguaje de programación |
-
 | Gradle 8.14.3 | Compilación y gestión de dependencias |
-
 | Java Swing | Interfaz gráfica |
-
 | Java Sockets | Comunicación cliente-servidor |
-
 | TCP/IP | Comunicación orientada a conexión |
-
 | UDP/IP | Comunicación mediante datagramas |
-
 | JSON | Intercambio y almacenamiento de información |
-
 | Base64 | Codificación de imágenes |
-
 | Git | Control de versiones |
-
 | GitHub | Repositorio de código fuente |
-
 | Visual Studio Code | Entorno de desarrollo |
-
 | Windows 11 | Sistema operativo de desarrollo |
 
 
@@ -395,25 +382,15 @@ El diagrama constituye una representación conceptual de la solución. Las imple
 
 
 | Clase | Responsabilidad |
-
 |---|---|
-
 | GameWindow | Administración de la interfaz gráfica Java Swing |
-
 | Client | Comunicación e interacción mediante consola |
-
 | Server | Recepción y procesamiento de solicitudes |
-
 | GameSession | Administración del estado de la partida |
-
 | MovieCharacter | Representación de personajes cinematográficos |
-
 | CharacterRepository | Administración del conjunto de personajes |
-
 | ImageUtils | Procesamiento y codificación de imágenes |
-
 | Leaderboard | Administración y persistencia de puntuaciones |
-
 | UdpProtocol | Fragmentación y reconstrucción de mensajes UDP |
 
 
@@ -829,23 +806,14 @@ Tanto TCP como UDP utilizan mensajes JSON para representar la información inter
 
 
 | Tipo | Dirección | Descripción |
-
 |---|---|---|
-
 | hello | Cliente a servidor | Comunicación inicial |
-
 | start | Cliente a servidor | Inicio de una partida |
-
 | guess | Cliente a servidor | Envío de una respuesta |
-
 | more | Cliente a servidor | Solicitud de una pista adicional |
-
 | next | Cliente a servidor | Solicitud de otro personaje |
-
 | restart | Cliente a servidor | Reinicio de la partida |
-
 | leaderboard | Cliente a servidor | Consulta de puntuaciones |
-
 | quit | Cliente a servidor | Finalización de la interacción |
 
 
@@ -867,39 +835,22 @@ Los nombres de campos y estructuras de los ejemplos de esta sección son ilustra
 
 
 | Campo ilustrativo | Tipo | Descripción |
-
 |---|---|---|
-
 | type | String | Identifica el tipo de solicitud |
-
 | requestId | String | Identificador único de una solicitud UDP |
-
 | player | String | Nombre del jugador |
-
 | answer | String | Respuesta ingresada |
-
 | success | Boolean | Resultado de una operación |
-
 | correct | Boolean | Indica si la respuesta es correcta |
-
 | score | Integer | Puntuación acumulada |
-
 | correctCount | Integer | Cantidad de respuestas correctas |
-
 | timeLeft | Integer | Tiempo restante |
-
 | hint | String | Pista del personaje |
-
 | hintIndex | Integer | Número de pista presentada |
-
 | image | String | Imagen codificada mediante Base64 |
-
 | finished | Boolean | Indica si la partida ha finalizado |
-
 | won | Boolean | Indica si el jugador obtuvo la victoria |
-
 | message | String | Mensaje informativo o de error |
-
 | leaderboard | Array | Colección de puntuaciones |
 
 
@@ -1573,17 +1524,11 @@ Para resolver esta situación se implementa:
 
 
 | Campo | Tamaño |
-
 |---|---|
-
 | Identificador del protocolo | 4 bytes |
-
 | Identificador del mensaje | 4 bytes |
-
 | Índice del fragmento | 4 bytes |
-
 | Cantidad total de fragmentos | 4 bytes |
-
 | Total de cabecera | 16 bytes |
 
 
@@ -1709,27 +1654,16 @@ La clase Leaderboard administra el almacenamiento y la consulta de los resultado
 
 
 | Característica | TCP | UDP |
-
 |---|---|---|
-
 | Orientado a conexión | Sí | No |
-
 | Entrega confiable nativa | Sí, mientras funciona la conexión | No |
-
 | Orden de entrega | Garantizado | No garantizado |
-
 | Unidad de comunicación | Flujo de bytes | Datagramas |
-
 | Retransmisión nativa | Sí | No |
-
 | Puerto utilizado | 8080 | 8081 |
-
 | Control adicional | Delimitación de mensajes | Fragmentación y retransmisión |
-
 | Transferencia de imágenes | Flujo de datos | Datagramas fragmentados |
-
 | Complejidad de confiabilidad | Menor en la aplicación | Mayor en la aplicación |
-
 | Manejo de solicitudes repetidas | Según la aplicación | Caché de respuestas implementada |
 
 
@@ -1751,41 +1685,23 @@ La comparación realizada es funcional y conceptual. No se realizaron mediciones
 
 
 | Prueba | Resultado |
-
 |---|---|
-
 | Compilación del módulo TCP | Satisfactorio |
-
 | Compilación del módulo UDP | Satisfactorio |
-
 | Comunicación cliente-servidor TCP | Satisfactorio |
-
 | Comunicación cliente-servidor UDP | Satisfactorio |
-
 | Transferencia de imágenes Base64 | Satisfactorio |
-
 | Reconstrucción de mensajes UDP | Satisfactorio |
-
 | Validación de respuestas correctas | Satisfactorio |
-
 | Validación de respuestas incorrectas | Satisfactorio |
-
 | Solicitud de pistas adicionales | Satisfactorio |
-
 | Cambio de personajes | Satisfactorio |
-
 | Finalización por victoria | Satisfactorio |
-
 | Finalización por tiempo agotado | Satisfactorio |
-
 | Persistencia de puntuaciones | Satisfactorio |
-
 | Reinicio de partidas | Satisfactorio |
-
 | Simulación de pérdida de respuesta UDP | Satisfactorio |
-
 | Recuperación mediante retransmisión | Satisfactorio |
-
 | Publicación en GitHub | Satisfactorio |
 
 
