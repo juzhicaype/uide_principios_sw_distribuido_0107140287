@@ -1,30 +1,30 @@
-\# CinemaGuess - ¿Cuánto sabes de cine?
+# CinemaGuess - ¿Cuánto sabes de cine?
 
 
 
-\## Información académica
+## Información académica
 
 
 
-\- \*\*Universidad:\*\* Universidad Internacional del Ecuador (UIDE).
+- **Universidad:** Universidad Internacional del Ecuador (UIDE).
 
-\- \*\*Carrera:\*\* Ingeniería de Software.
+- **Carrera:** Ingeniería de Software.
 
-\- \*\*Estudiante:\*\* Juan Carlos Zhicay Pérez.
+- **Estudiante:** Juan Carlos Zhicay Pérez.
 
-\- \*\*Asignatura:\*\* Principios de Software Distribuido.
+- **Asignatura:** Principios de Software Distribuido.
 
-\- \*\*Actividad:\*\* Trabajo Autónomo 2.
+- **Actividad:** Trabajo Autónomo 2.
 
-\- \*\*Año:\*\* 2026.
-
-
-
-\---
+- **Año:** 2026.
 
 
 
-\## 1. Descripción del proyecto
+---
+
+
+
+## 1. Descripción del proyecto
 
 
 
@@ -44,11 +44,11 @@ El proyecto permite analizar las diferencias entre TCP y UDP mediante la impleme
 
 
 
-\## 2. Objetivos
+## 2. Objetivos
 
 
 
-\### 2.1. Objetivo general
+### 2.1. Objetivo general
 
 
 
@@ -56,31 +56,31 @@ Desarrollar una aplicación distribuida que permita implementar, evaluar y compa
 
 
 
-\### 2.2. Objetivos específicos
+### 2.2. Objetivos específicos
 
 
 
-\- Implementar una arquitectura cliente-servidor mediante Java Sockets.
+- Implementar una arquitectura cliente-servidor mediante Java Sockets.
 
-\- Desarrollar una interfaz gráfica utilizando Java Swing.
+- Desarrollar una interfaz gráfica utilizando Java Swing.
 
-\- Implementar la comunicación mediante mensajes JSON.
+- Implementar la comunicación mediante mensajes JSON.
 
-\- Transferir imágenes utilizando codificación Base64.
+- Transferir imágenes utilizando codificación Base64.
 
-\- Implementar mecanismos de fragmentación y reconstrucción UDP.
+- Implementar mecanismos de fragmentación y reconstrucción UDP.
 
-\- Incorporar mecanismos de retransmisión ante pérdidas de respuestas.
+- Incorporar mecanismos de retransmisión ante pérdidas de respuestas.
 
-\- Almacenar las puntuaciones mediante archivos JSON.
+- Almacenar las puntuaciones mediante archivos JSON.
 
-\- Realizar pruebas funcionales de ambos protocolos.
+- Realizar pruebas funcionales de ambos protocolos.
 
-\- Documentar y publicar el proyecto mediante GitHub.
+- Documentar y publicar el proyecto mediante GitHub.
 
 
 
-\## 3. Tecnologías utilizadas
+## 3. Tecnologías utilizadas
 
 
 
@@ -114,155 +114,155 @@ Desarrollar una aplicación distribuida que permita implementar, evaluar y compa
 
 
 
-\## 4. Características del videojuego
+## 4. Características del videojuego
 
 
 
-\- Registro del nombre del jugador.
+- Registro del nombre del jugador.
 
-\- Interfaz gráfica interactiva.
+- Interfaz gráfica interactiva.
 
-\- Temporizador de 60 segundos.
+- Temporizador de 60 segundos.
 
-\- Selección de personajes cinematográficos.
+- Selección de personajes cinematográficos.
 
-\- Visualización de imágenes.
+- Visualización de imágenes.
 
-\- Sistema de cuatro pistas por personaje.
+- Sistema de cuatro pistas por personaje.
 
-\- Validación de respuestas.
+- Validación de respuestas.
 
-\- Sistema de puntuaciones.
+- Sistema de puntuaciones.
 
-\- Asignación de 100 puntos por respuesta correcta.
+- Asignación de 100 puntos por respuesta correcta.
 
-\- Objetivo de tres respuestas correctas.
+- Objetivo de tres respuestas correctas.
 
-\- Pantallas de victoria y derrota.
+- Pantallas de victoria y derrota.
 
-\- Reinicio de partidas.
+- Reinicio de partidas.
 
-\- Marcador persistente mediante JSON.
+- Marcador persistente mediante JSON.
 
-\- Comunicación mediante TCP y UDP.
+- Comunicación mediante TCP y UDP.
 
-\- Fragmentación y reconstrucción de mensajes UDP.
+- Fragmentación y reconstrucción de mensajes UDP.
 
-\- Retransmisión ante tiempos de espera agotados.
+- Retransmisión ante tiempos de espera agotados.
 
-\- Control de solicitudes duplicadas.
+- Control de solicitudes duplicadas.
 
 
 
-\## 5. Checklist de requisitos cumplidos
+## 5. Checklist de requisitos cumplidos
 
 
 
-\### Arquitectura y desarrollo
+### Arquitectura y desarrollo
 
 
 
-\- \[x] Desarrollo de una aplicación distribuida.
+- [x] Desarrollo de una aplicación distribuida.
 
-\- \[x] Implementación de arquitectura cliente-servidor.
+- [x] Implementación de arquitectura cliente-servidor.
 
-\- \[x] Implementación del servidor TCP.
+- [x] Implementación del servidor TCP.
 
-\- \[x] Implementación del cliente TCP.
+- [x] Implementación del cliente TCP.
 
-\- \[x] Implementación del servidor UDP.
+- [x] Implementación del servidor UDP.
 
-\- \[x] Implementación del cliente UDP.
+- [x] Implementación del cliente UDP.
 
-\- \[x] Compilación mediante Gradle.
+- [x] Compilación mediante Gradle.
 
-\- \[x] Separación del proyecto en módulos.
+- [x] Separación del proyecto en módulos.
 
 
 
-\### Funcionalidades del videojuego
+### Funcionalidades del videojuego
 
 
 
-\- \[x] Interfaz gráfica mediante Java Swing.
+- [x] Interfaz gráfica mediante Java Swing.
 
-\- \[x] Registro del jugador.
+- [x] Registro del jugador.
 
-\- \[x] Temporizador de 60 segundos.
+- [x] Temporizador de 60 segundos.
 
-\- \[x] Visualización de personajes cinematográficos.
+- [x] Visualización de personajes cinematográficos.
 
-\- \[x] Sistema de pistas.
+- [x] Sistema de pistas.
 
-\- \[x] Validación de respuestas.
+- [x] Validación de respuestas.
 
-\- \[x] Sistema de puntuaciones.
+- [x] Sistema de puntuaciones.
 
-\- \[x] Pantalla de victoria.
+- [x] Pantalla de victoria.
 
-\- \[x] Pantalla de derrota.
+- [x] Pantalla de derrota.
 
-\- \[x] Reinicio de partidas.
+- [x] Reinicio de partidas.
 
-\- \[x] Marcador de puntuaciones persistente.
+- [x] Marcador de puntuaciones persistente.
 
 
 
-\### Comunicación y confiabilidad
+### Comunicación y confiabilidad
 
 
 
-\- \[x] Intercambio de mensajes JSON.
+- [x] Intercambio de mensajes JSON.
 
-\- \[x] Transferencia de imágenes mediante Base64.
+- [x] Transferencia de imágenes mediante Base64.
 
-\- \[x] Fragmentación de mensajes UDP.
+- [x] Fragmentación de mensajes UDP.
 
-\- \[x] Reconstrucción ordenada de fragmentos.
+- [x] Reconstrucción ordenada de fragmentos.
 
-\- \[x] Control de fragmentos duplicados.
+- [x] Control de fragmentos duplicados.
 
-\- \[x] Identificación de solicitudes.
+- [x] Identificación de solicitudes.
 
-\- \[x] Retransmisión ante tiempos de espera agotados.
+- [x] Retransmisión ante tiempos de espera agotados.
 
-\- \[x] Control de solicitudes repetidas.
+- [x] Control de solicitudes repetidas.
 
-\- \[x] Simulación de pérdida de respuesta UDP.
+- [x] Simulación de pérdida de respuesta UDP.
 
 
 
-\### Pruebas y documentación
+### Pruebas y documentación
 
 
 
-\- \[x] Pruebas funcionales TCP.
+- [x] Pruebas funcionales TCP.
 
-\- \[x] Pruebas funcionales UDP.
+- [x] Pruebas funcionales UDP.
 
-\- \[x] Pruebas de victoria y derrota.
+- [x] Pruebas de victoria y derrota.
 
-\- \[x] Pruebas de persistencia de puntuaciones.
+- [x] Pruebas de persistencia de puntuaciones.
 
-\- \[x] Pruebas de recuperación de respuestas UDP.
+- [x] Pruebas de recuperación de respuestas UDP.
 
-\- \[x] Documentación README.md.
+- [x] Documentación README.md.
 
-\- \[x] Instrucciones de compilación y ejecución.
+- [x] Instrucciones de compilación y ejecución.
 
-\- \[x] Documentación de arquitectura.
+- [x] Documentación de arquitectura.
 
-\- \[x] Publicación del código fuente en GitHub.
+- [x] Publicación del código fuente en GitHub.
 
-\- \[ ] Incorporación y verificación final de la imagen UML.
+- [ ] Incorporación y verificación final de la imagen UML.
 
-\- \[ ] Validación de los ejemplos JSON contra el código fuente.
+- [ ] Validación de los ejemplos JSON contra el código fuente.
 
-\- \[ ] Video demostrativo.
+- [ ] Video demostrativo.
 
 
 
-\## 6. Arquitectura del sistema
+## 6. Arquitectura del sistema
 
 
 
@@ -270,7 +270,7 @@ CinemaGuess utiliza una arquitectura cliente-servidor que permite separar la pre
 
 
 
-\### 6.1. Cliente
+### 6.1. Cliente
 
 
 
@@ -278,25 +278,25 @@ El cliente proporciona la interfaz de usuario y permite:
 
 
 
-\- Registrar el nombre del jugador.
+- Registrar el nombre del jugador.
 
-\- Visualizar imágenes y pistas.
+- Visualizar imágenes y pistas.
 
-\- Enviar respuestas al servidor.
+- Enviar respuestas al servidor.
 
-\- Solicitar pistas adicionales.
+- Solicitar pistas adicionales.
 
-\- Solicitar nuevos personajes.
+- Solicitar nuevos personajes.
 
-\- Visualizar el temporizador.
+- Visualizar el temporizador.
 
-\- Consultar puntuaciones.
+- Consultar puntuaciones.
 
-\- Reiniciar partidas.
+- Reiniciar partidas.
 
 
 
-\### 6.2. Servidor
+### 6.2. Servidor
 
 
 
@@ -304,25 +304,25 @@ El servidor administra:
 
 
 
-\- Las solicitudes recibidas.
+- Las solicitudes recibidas.
 
-\- Las sesiones de juego.
+- Las sesiones de juego.
 
-\- La selección de personajes.
+- La selección de personajes.
 
-\- La validación de respuestas.
+- La validación de respuestas.
 
-\- El estado de las partidas.
+- El estado de las partidas.
 
-\- Las puntuaciones.
+- Las puntuaciones.
 
-\- La preparación de imágenes.
+- La preparación de imágenes.
 
-\- La persistencia de resultados.
+- La persistencia de resultados.
 
 
 
-\### 6.3. Comunicación TCP
+### 6.3. Comunicación TCP
 
 
 
@@ -344,7 +344,7 @@ TCP proporciona una comunicación orientada a conexión, con mecanismos nativos 
 
 
 
-\### 6.4. Comunicación UDP
+### 6.4. Comunicación UDP
 
 
 
@@ -370,7 +370,7 @@ Para mejorar la confiabilidad, la aplicación implementa mecanismos adicionales 
 
 
 
-\## 7. Diagrama UML de clases
+## 7. Diagrama UML de clases
 
 
 
@@ -378,11 +378,11 @@ El siguiente diagrama representa la arquitectura general del proyecto CinemaGues
 
 
 
-!\[Diagrama UML de CinemaGuess](docs/uml\_cinemaguess.png)
+![Diagrama UML de CinemaGuess](docs/uml_cinemaguess.png)
 
 
 
-\*Figura 1. Diagrama UML principal de la solución CinemaGuess.\*
+*Figura 1. Diagrama UML principal de la solución CinemaGuess.*
 
 
 
@@ -390,7 +390,7 @@ El diagrama constituye una representación conceptual de la solución. Las imple
 
 
 
-\### 7.1. Descripción de las clases principales
+### 7.1. Descripción de las clases principales
 
 
 
@@ -422,7 +422,7 @@ Las clases se encuentran organizadas en los módulos TCP y UDP. La clase UdpProt
 
 
 
-\## 8. Estructura del proyecto
+## 8. Estructura del proyecto
 
 
 
@@ -440,7 +440,7 @@ Las clases se encuentran organizadas en los módulos TCP y UDP. La clase UdpProt
 
 &#x20;   |   |-- ARQUITECTURA.md
 
-&#x20;   |   |-- uml\_cinemaguess.png
+&#x20;   |   |-- uml_cinemaguess.png
 
 &#x20;   |
 
@@ -524,27 +524,27 @@ Las clases se encuentran organizadas en los módulos TCP y UDP. La clase UdpProt
 
 
 
-\## 9. Requisitos de ejecución
+## 9. Requisitos de ejecución
 
 
 
-\- Java JDK 17.
+- Java JDK 17.
 
-\- Gradle 8.14.3.
+- Gradle 8.14.3.
 
-\- Sistema operativo compatible con Java.
+- Sistema operativo compatible con Java.
 
-\- Entorno gráfico compatible con Java Swing.
+- Entorno gráfico compatible con Java Swing.
 
-\- Puerto TCP 8080 disponible.
+- Puerto TCP 8080 disponible.
 
-\- Puerto UDP 8081 disponible.
+- Puerto UDP 8081 disponible.
 
-\- Conexión a Internet para descargar las dependencias iniciales.
+- Conexión a Internet para descargar las dependencias iniciales.
 
 
 
-\### 9.1. Verificación de Java
+### 9.1. Verificación de Java
 
 
 
@@ -556,7 +556,7 @@ java -version
 
 
 
-\### 9.2. Verificación de Gradle
+### 9.2. Verificación de Gradle
 
 
 
@@ -568,7 +568,7 @@ gradle -v
 
 
 
-\## 10. Obtención del código fuente
+## 10. Obtención del código fuente
 
 
 
@@ -580,7 +580,7 @@ Repositorio:
 
 
 
-https://github.com/juzhicaype/uide\_principios\_sw\_distribuido\_0107140287
+https://github.com/juzhicaype/uide_principios_sw_distribuido_0107140287
 
 
 
@@ -590,7 +590,7 @@ Para clonar el repositorio, utilizando una cuenta con acceso:
 
 ```powershell
 
-git clone https://github.com/juzhicaype/uide\_principios\_sw\_distribuido\_0107140287.git
+git clone https://github.com/juzhicaype/uide_principios_sw_distribuido_0107140287.git
 
 ```
 
@@ -602,7 +602,7 @@ Ingresar a la carpeta del proyecto:
 
 ```powershell
 
-cd uide\_principios\_sw\_distribuido\_0107140287
+cd uide_principios_sw_distribuido_0107140287
 
 cd Autonomo2/CinemaGuess
 
@@ -610,7 +610,7 @@ cd Autonomo2/CinemaGuess
 
 
 
-\## 11. Compilación del proyecto
+## 11. Compilación del proyecto
 
 
 
@@ -642,7 +642,7 @@ BUILD SUCCESSFUL
 
 
 
-\## 12. Ejecución del módulo TCP
+## 12. Ejecución del módulo TCP
 
 
 
@@ -650,7 +650,7 @@ Abrir dos terminales en la carpeta principal del proyecto.
 
 
 
-\### 12.1. Servidor TCP
+### 12.1. Servidor TCP
 
 
 
@@ -670,7 +670,7 @@ El servidor utiliza el puerto TCP 8080.
 
 
 
-\### 12.2. Cliente TCP con interfaz gráfica
+### 12.2. Cliente TCP con interfaz gráfica
 
 
 
@@ -690,7 +690,7 @@ Se abrirá la interfaz gráfica del videojuego CinemaGuess.
 
 
 
-\### 12.3. Cliente TCP por consola
+### 12.3. Cliente TCP por consola
 
 
 
@@ -706,7 +706,7 @@ gradle :tcp:runClient -q --console=plain
 
 
 
-\## 13. Ejecución del módulo UDP
+## 13. Ejecución del módulo UDP
 
 
 
@@ -714,7 +714,7 @@ Abrir dos terminales en la carpeta principal del proyecto.
 
 
 
-\### 13.1. Servidor UDP
+### 13.1. Servidor UDP
 
 
 
@@ -734,7 +734,7 @@ El servidor utiliza el puerto UDP 8081.
 
 
 
-\### 13.2. Cliente UDP con interfaz gráfica
+### 13.2. Cliente UDP con interfaz gráfica
 
 
 
@@ -750,7 +750,7 @@ gradle :udp:runGUI -q --console=plain
 
 
 
-\### 13.3. Cliente UDP por consola
+### 13.3. Cliente UDP por consola
 
 
 
@@ -766,7 +766,7 @@ gradle :udp:runClient -q --console=plain
 
 
 
-\## 14. Funcionamiento del videojuego
+## 14. Funcionamiento del videojuego
 
 
 
@@ -774,41 +774,41 @@ El funcionamiento general de CinemaGuess comprende las siguientes etapas:
 
 
 
-1\. El jugador inicia la aplicación.
+1. El jugador inicia la aplicación.
 
-2\. Registra su nombre.
+2. Registra su nombre.
 
-3\. El cliente envía una solicitud al servidor.
+3. El cliente envía una solicitud al servidor.
 
-4\. El servidor inicializa la sesión de juego.
+4. El servidor inicializa la sesión de juego.
 
-5\. Se selecciona un personaje cinematográfico.
+5. Se selecciona un personaje cinematográfico.
 
-6\. Se envía la imagen codificada mediante Base64.
+6. Se envía la imagen codificada mediante Base64.
 
-7\. El cliente presenta la imagen y la pista inicial.
+7. El cliente presenta la imagen y la pista inicial.
 
-8\. El jugador ingresa una respuesta.
+8. El jugador ingresa una respuesta.
 
-9\. El servidor valida la respuesta.
+9. El servidor valida la respuesta.
 
-10\. Se actualiza el estado de la partida.
+10. Se actualiza el estado de la partida.
 
-11\. El jugador puede solicitar pistas adicionales.
+11. El jugador puede solicitar pistas adicionales.
 
-12\. Cada respuesta correcta proporciona 100 puntos.
+12. Cada respuesta correcta proporciona 100 puntos.
 
-13\. Al alcanzar tres aciertos se obtiene la victoria.
+13. Al alcanzar tres aciertos se obtiene la victoria.
 
-14\. Si se agota el tiempo sin alcanzar el objetivo, se produce la derrota.
+14. Si se agota el tiempo sin alcanzar el objetivo, se produce la derrota.
 
-15\. El resultado se almacena en el marcador.
+15. El resultado se almacena en el marcador.
 
-16\. El jugador puede iniciar una nueva partida.
+16. El jugador puede iniciar una nueva partida.
 
 
 
-\## 15. Protocolo de comunicación JSON
+## 15. Protocolo de comunicación JSON
 
 
 
@@ -824,7 +824,7 @@ Tanto TCP como UDP utilizan mensajes JSON para representar la información inter
 
 
 
-\### 15.1. Tipos de mensajes
+### 15.1. Tipos de mensajes
 
 
 
@@ -854,7 +854,7 @@ El servidor devuelve información asociada al resultado de cada solicitud y al e
 
 
 
-\### 15.2. Información incluida en los mensajes
+### 15.2. Información incluida en los mensajes
 
 
 
@@ -904,7 +904,7 @@ Los nombres de campos y estructuras de los ejemplos de esta sección son ilustra
 
 
 
-\### 15.3. Ejemplo ilustrativo: comunicación inicial
+### 15.3. Ejemplo ilustrativo: comunicación inicial
 
 
 
@@ -942,7 +942,7 @@ Respuesta conceptual:
 
 
 
-\### 15.4. Ejemplo ilustrativo: inicio de partida
+### 15.4. Ejemplo ilustrativo: inicio de partida
 
 
 
@@ -986,7 +986,7 @@ Respuesta conceptual:
 
 &#x20; "hint": "Personaje de una saga cinematografica",
 
-&#x20; "image": "BASE64\_IMAGE\_DATA",
+&#x20; "image": "BASE64_IMAGE_DATA",
 
 &#x20; "finished": false,
 
@@ -998,11 +998,11 @@ Respuesta conceptual:
 
 
 
-El valor BASE64\_IMAGE\_DATA representa de forma abreviada el contenido de una imagen codificada.
+El valor BASE64_IMAGE_DATA representa de forma abreviada el contenido de una imagen codificada.
 
 
 
-\### 15.5. Ejemplo ilustrativo: respuesta correcta
+### 15.5. Ejemplo ilustrativo: respuesta correcta
 
 
 
@@ -1050,7 +1050,7 @@ Respuesta conceptual:
 
 
 
-\### 15.6. Ejemplo ilustrativo: respuesta incorrecta
+### 15.6. Ejemplo ilustrativo: respuesta incorrecta
 
 
 
@@ -1098,7 +1098,7 @@ Una respuesta incorrecta corresponde a una situación normal del videojuego y no
 
 
 
-\### 15.7. Ejemplo ilustrativo: solicitud de pista adicional
+### 15.7. Ejemplo ilustrativo: solicitud de pista adicional
 
 
 
@@ -1138,7 +1138,7 @@ Respuesta conceptual:
 
 
 
-\### 15.8. Ejemplo ilustrativo: siguiente personaje
+### 15.8. Ejemplo ilustrativo: siguiente personaje
 
 
 
@@ -1172,7 +1172,7 @@ Respuesta conceptual:
 
 &#x20; "hint": "Es un superheroe",
 
-&#x20; "image": "BASE64\_IMAGE\_DATA"
+&#x20; "image": "BASE64_IMAGE_DATA"
 
 }
 
@@ -1180,7 +1180,7 @@ Respuesta conceptual:
 
 
 
-\### 15.9. Ejemplo ilustrativo: victoria
+### 15.9. Ejemplo ilustrativo: victoria
 
 
 
@@ -1210,7 +1210,7 @@ Estado de la partida:
 
 
 
-\### 15.10. Ejemplo ilustrativo: derrota
+### 15.10. Ejemplo ilustrativo: derrota
 
 
 
@@ -1240,7 +1240,7 @@ Estado de la partida:
 
 
 
-\### 15.11. Ejemplo ilustrativo: consulta de puntuaciones
+### 15.11. Ejemplo ilustrativo: consulta de puntuaciones
 
 
 
@@ -1270,7 +1270,7 @@ Respuesta conceptual:
 
 &#x20; "success": true,
 
-&#x20; "leaderboard": \[
+&#x20; "leaderboard": [
 
 &#x20;   {
 
@@ -1292,7 +1292,7 @@ Respuesta conceptual:
 
 
 
-\### 15.12. Ejemplo ilustrativo: reinicio
+### 15.12. Ejemplo ilustrativo: reinicio
 
 
 
@@ -1338,7 +1338,7 @@ Respuesta conceptual:
 
 
 
-\### 15.13. Ejemplo ilustrativo: finalización
+### 15.13. Ejemplo ilustrativo: finalización
 
 
 
@@ -1362,7 +1362,7 @@ La solicitud permite finalizar la interacción del cliente con el servidor.
 
 
 
-\### 15.14. Ejemplos de mensajes de error
+### 15.14. Ejemplos de mensajes de error
 
 
 
@@ -1370,7 +1370,7 @@ Los siguientes ejemplos representan posibles errores del protocolo. No constituy
 
 
 
-\#### Solicitud desconocida
+#### Solicitud desconocida
 
 
 
@@ -1408,7 +1408,7 @@ Respuesta conceptual:
 
 
 
-\#### Solicitud sin información necesaria
+#### Solicitud sin información necesaria
 
 
 
@@ -1446,7 +1446,7 @@ Respuesta conceptual:
 
 
 
-\#### Partida no inicializada
+#### Partida no inicializada
 
 
 
@@ -1468,7 +1468,7 @@ Respuesta conceptual:
 
 
 
-\#### Tiempo de espera agotado en UDP
+#### Tiempo de espera agotado en UDP
 
 
 
@@ -1494,7 +1494,7 @@ En UDP, la ausencia de una respuesta puede activar el mecanismo de retransmisió
 
 
 
-\## 16. Transferencia de imágenes mediante Base64
+## 16. Transferencia de imágenes mediante Base64
 
 
 
@@ -1510,21 +1510,21 @@ El proceso general comprende:
 
 
 
-1\. Lectura de la imagen.
+1. Lectura de la imagen.
 
-2\. Conversión de los datos binarios a Base64.
+2. Conversión de los datos binarios a Base64.
 
-3\. Incorporación de la cadena al mensaje JSON.
+3. Incorporación de la cadena al mensaje JSON.
 
-4\. Transmisión mediante TCP o UDP.
+4. Transmisión mediante TCP o UDP.
 
-5\. Recepción del mensaje.
+5. Recepción del mensaje.
 
-6\. Decodificación de la cadena Base64.
+6. Decodificación de la cadena Base64.
 
-7\. Reconstrucción de la imagen.
+7. Reconstrucción de la imagen.
 
-8\. Presentación mediante Java Swing.
+8. Presentación mediante Java Swing.
 
 
 
@@ -1532,7 +1532,7 @@ Base64 facilita el transporte de datos binarios dentro de estructuras JSON, aunq
 
 
 
-\## 17. Implementación de confiabilidad UDP
+## 17. Implementación de confiabilidad UDP
 
 
 
@@ -1540,7 +1540,7 @@ Debido a que UDP no garantiza la entrega ni el orden de los datagramas, CinemaGu
 
 
 
-\### 17.1. Fragmentación de mensajes
+### 17.1. Fragmentación de mensajes
 
 
 
@@ -1552,23 +1552,23 @@ Para resolver esta situación se implementa:
 
 
 
-\- Fragmentos de datos de hasta 1200 bytes.
+- Fragmentos de datos de hasta 1200 bytes.
 
-\- Cabecera personalizada de 16 bytes.
+- Cabecera personalizada de 16 bytes.
 
-\- Identificadores de mensajes.
+- Identificadores de mensajes.
 
-\- Numeración de fragmentos.
+- Numeración de fragmentos.
 
-\- Cantidad total de fragmentos.
+- Cantidad total de fragmentos.
 
-\- Reconstrucción ordenada del mensaje.
+- Reconstrucción ordenada del mensaje.
 
-\- Control de fragmentos duplicados.
+- Control de fragmentos duplicados.
 
 
 
-\### 17.2. Estructura general de la cabecera UDP
+### 17.2. Estructura general de la cabecera UDP
 
 
 
@@ -1592,7 +1592,7 @@ La cabecera permite identificar los fragmentos pertenecientes a un mismo mensaje
 
 
 
-\### 17.3. Identificación de solicitudes
+### 17.3. Identificación de solicitudes
 
 
 
@@ -1622,7 +1622,7 @@ El identificador permite reconocer solicitudes repetidas y recuperar respuestas 
 
 
 
-\### 17.4. Retransmisión
+### 17.4. Retransmisión
 
 
 
@@ -1630,15 +1630,15 @@ La aplicación incorpora:
 
 
 
-\- Tiempo de espera de 5000 milisegundos.
+- Tiempo de espera de 5000 milisegundos.
 
-\- Hasta tres intentos de comunicación.
+- Hasta tres intentos de comunicación.
 
-\- Reenvío de solicitudes ante ausencia de respuesta.
+- Reenvío de solicitudes ante ausencia de respuesta.
 
-\- Caché de respuestas para solicitudes repetidas.
+- Caché de respuestas para solicitudes repetidas.
 
-\- Control de operaciones duplicadas.
+- Control de operaciones duplicadas.
 
 
 
@@ -1654,7 +1654,7 @@ Estos mecanismos mejoran la confiabilidad de la aplicación, aunque no garantiza
 
 
 
-\## 18. Persistencia de puntuaciones
+## 18. Persistencia de puntuaciones
 
 
 
@@ -1680,7 +1680,7 @@ Ejemplo representativo:
 
 ```json
 
-\[
+[
 
 &#x20; {
 
@@ -1704,7 +1704,7 @@ La clase Leaderboard administra el almacenamiento y la consulta de los resultado
 
 
 
-\## 19. Comparación entre TCP y UDP
+## 19. Comparación entre TCP y UDP
 
 
 
@@ -1746,7 +1746,7 @@ La comparación realizada es funcional y conceptual. No se realizaron mediciones
 
 
 
-\## 20. Pruebas realizadas
+## 20. Pruebas realizadas
 
 
 
@@ -1794,7 +1794,7 @@ Las pruebas funcionales se realizaron en un entorno local mediante localhost.
 
 
 
-\### 20.1. Prueba de pérdida de respuesta UDP
+### 20.1. Prueba de pérdida de respuesta UDP
 
 
 
@@ -1806,25 +1806,25 @@ El procedimiento consistió en:
 
 
 
-1\. Iniciar el servidor UDP.
+1. Iniciar el servidor UDP.
 
-2\. Iniciar el cliente UDP.
+2. Iniciar el cliente UDP.
 
-3\. Establecer una partida.
+3. Establecer una partida.
 
-4\. Solicitar una pista adicional.
+4. Solicitar una pista adicional.
 
-5\. Simular la pérdida de la respuesta.
+5. Simular la pérdida de la respuesta.
 
-6\. Esperar la detección del tiempo de espera agotado.
+6. Esperar la detección del tiempo de espera agotado.
 
-7\. Verificar el nuevo intento del cliente.
+7. Verificar el nuevo intento del cliente.
 
-8\. Recuperar la respuesta almacenada.
+8. Recuperar la respuesta almacenada.
 
-9\. Reconstruir el mensaje recibido.
+9. Reconstruir el mensaje recibido.
 
-10\. Comprobar que la pista se presentó correctamente.
+10. Comprobar que la pista se presentó correctamente.
 
 
 
@@ -1836,7 +1836,7 @@ Una vez finalizada la prueba, se restauró el código del servidor a su funciona
 
 
 
-\## 21. Resultados obtenidos
+## 21. Resultados obtenidos
 
 
 
@@ -1848,21 +1848,21 @@ Ambas versiones permiten:
 
 
 
-\- Establecer comunicación cliente-servidor.
+- Establecer comunicación cliente-servidor.
 
-\- Visualizar personajes cinematográficos.
+- Visualizar personajes cinematográficos.
 
-\- Solicitar pistas.
+- Solicitar pistas.
 
-\- Validar respuestas.
+- Validar respuestas.
 
-\- Administrar el temporizador.
+- Administrar el temporizador.
 
-\- Actualizar puntuaciones.
+- Actualizar puntuaciones.
 
-\- Finalizar partidas.
+- Finalizar partidas.
 
-\- Almacenar resultados.
+- Almacenar resultados.
 
 
 
@@ -1882,7 +1882,7 @@ Los resultados demuestran el funcionamiento de los mecanismos de comunicación y
 
 
 
-\## 22. Documentación complementaria
+## 22. Documentación complementaria
 
 
 
@@ -1890,7 +1890,7 @@ La documentación técnica de arquitectura se encuentra disponible en:
 
 
 
-\[Documentación de arquitectura](docs/ARQUITECTURA.md)
+[Documentación de arquitectura](docs/ARQUITECTURA.md)
 
 
 
@@ -1898,7 +1898,7 @@ El diagrama UML se encuentra ubicado en:
 
 
 
-&#x20;   docs/uml\_cinemaguess.png
+&#x20;   docs/uml_cinemaguess.png
 
 
 
@@ -1906,7 +1906,7 @@ El proyecto incluye documentación técnica, código fuente, recursos gráficos 
 
 
 
-\## 23. Video demostrativo
+## 23. Video demostrativo
 
 
 
@@ -1914,35 +1914,35 @@ El video demostrativo presentará:
 
 
 
-\- Descripción general del proyecto.
+- Descripción general del proyecto.
 
-\- Estructura del código fuente.
+- Estructura del código fuente.
 
-\- Compilación mediante Gradle.
+- Compilación mediante Gradle.
 
-\- Ejecución del servidor y cliente TCP.
+- Ejecución del servidor y cliente TCP.
 
-\- Ejecución del servidor y cliente UDP.
+- Ejecución del servidor y cliente UDP.
 
-\- Funcionamiento del videojuego.
+- Funcionamiento del videojuego.
 
-\- Transferencia de imágenes.
+- Transferencia de imágenes.
 
-\- Fragmentación y reconstrucción UDP.
+- Fragmentación y reconstrucción UDP.
 
-\- Mecanismos de retransmisión.
+- Mecanismos de retransmisión.
 
-\- Persistencia de puntuaciones.
+- Persistencia de puntuaciones.
 
-\- Documentación y repositorio GitHub.
-
-
-
-\*\*Enlace del video:\*\* pendiente de publicación.
+- Documentación y repositorio GitHub.
 
 
 
-\## 24. Conclusiones
+**Enlace del video:** pendiente de publicación.
+
+
+
+## 24. Conclusiones
 
 
 
@@ -1974,63 +1974,63 @@ Finalmente, la utilización de Gradle, Git y GitHub permitió organizar el desar
 
 
 
-\## 25. Referencias
+## 25. Referencias
 
 
 
-\- Oracle. Java Platform, Standard Edition 17 API Specification.
+- Oracle. Java Platform, Standard Edition 17 API Specification.
 
 &#x20; https://docs.oracle.com/en/java/javase/17/docs/api/
 
 
 
-\- Oracle. Java Networking.
+- Oracle. Java Networking.
 
 &#x20; https://docs.oracle.com/javase/tutorial/networking/
 
 
 
-\- Oracle. Creating a GUI With Swing.
+- Oracle. Creating a GUI With Swing.
 
 &#x20; https://docs.oracle.com/javase/tutorial/uiswing/
 
 
 
-\- Gradle. Gradle User Manual.
+- Gradle. Gradle User Manual.
 
 &#x20; https://docs.gradle.org/8.14.3/userguide/userguide.html
 
 
 
-\- RFC 9293. Transmission Control Protocol (TCP).
+- RFC 9293. Transmission Control Protocol (TCP).
 
 &#x20; https://www.rfc-editor.org/rfc/rfc9293
 
 
 
-\- RFC 768. User Datagram Protocol (UDP).
+- RFC 768. User Datagram Protocol (UDP).
 
 &#x20; https://www.rfc-editor.org/rfc/rfc768
 
 
 
-\- RFC 8259. The JavaScript Object Notation (JSON) Data Interchange Format.
+- RFC 8259. The JavaScript Object Notation (JSON) Data Interchange Format.
 
 &#x20; https://www.rfc-editor.org/rfc/rfc8259
 
 
 
-\- RFC 4648. Base-N Encodings.
+- RFC 4648. Base-N Encodings.
 
 &#x20; https://www.rfc-editor.org/rfc/rfc4648
 
 
 
-\## 26. Autor
+## 26. Autor
 
 
 
-\*\*Juan Carlos Zhicay Pérez\*\*
+**Juan Carlos Zhicay Pérez**
 
 
 
@@ -2050,7 +2050,7 @@ Trabajo Autónomo 2 - Principios de Software Distribuido
 
 
 
-\---
+---
 
 
 
