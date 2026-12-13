@@ -1,0 +1,22 @@
+# Archivos generados por Gradle
+.gradle/
+**/build/
+
+# Archivos compilados
+*.class
+
+# Archivos temporales y respaldos
+*.bak
+*.tmp
+*.log
+docs/respaldo_tcp/
+
+# Editores de codigo
+.vscode/
+.idea/
+*.iml
+
+# Archivos del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,27 @@
+tasks.register('runServer', JavaExec) {
+    group = 'CinemaGuess'
+    description = 'Inicia el servidor UDP'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cinemaguess.udp.Server'
+    workingDir = rootProject.projectDir
+    args(project.findProperty('port') ?: '8081')
+}
+
+tasks.register('runClient', JavaExec) {
+    group = 'CinemaGuess'
+    description = 'Inicia el cliente UDP'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cinemaguess.udp.Client'
+    standardInput = System.in
+    workingDir = rootProject.projectDir
+    args(project.findProperty('host') ?: 'localhost', project.findProperty('port') ?: '8081')
+}
+
+tasks.register('runGUI', JavaExec) {
+    group = 'CinemaGuess'
+    description = 'Inicia la interfaz grafica UDP'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cinemaguess.udp.GameWindow'
+    workingDir = rootProject.projectDir
+    args(project.findProperty('host') ?: 'localhost', project.findProperty('port') ?: '8081')
+}

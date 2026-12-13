@@ -1,0 +1,44 @@
+
+tasks.register('runServer', JavaExec) {
+    group = 'CinemaGuess'
+    description = 'Inicia el servidor TCP'
+
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cinemaguess.tcp.Server'
+
+    workingDir = rootProject.projectDir
+
+    args(project.findProperty('port') ?: '8080')
+}
+
+tasks.register('runClient', JavaExec) {
+    group = 'CinemaGuess'
+    description = 'Inicia el cliente TCP'
+
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cinemaguess.tcp.Client'
+
+    standardInput = System.in
+
+    workingDir = rootProject.projectDir
+
+    args(
+        project.findProperty('host') ?: 'localhost',
+        project.findProperty('port') ?: '8080'
+    )
+}
+
+tasks.register('runGUI', JavaExec) {
+    group = 'CinemaGuess'
+    description = 'Inicia la interfaz grafica TCP'
+
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cinemaguess.tcp.GameWindow'
+
+    workingDir = rootProject.projectDir
+
+    args(
+        project.findProperty('host') ?: 'localhost',
+        project.findProperty('port') ?: '8080'
+    )
+}
