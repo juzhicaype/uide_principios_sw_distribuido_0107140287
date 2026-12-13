@@ -378,3 +378,16 @@ CinemaGuess permite estudiar los fundamentos de los sistemas distribuidos median
 
 ---
 Proyecto desarrollado con fines académicos. Los personajes e imágenes cinematográficas pertenecen a sus respectivos titulares de derechos.
+
+
+## Video demostrativo
+
+En el siguiente video se presenta la ejecucion y el funcionamiento
+del videojuego CinemaGuess mediante los protocolos TCP y UDP,
+utilizando la interfaz grafica Java Swing.
+
+[Ver video demostrativo en Google Drive](https://drive.google.com/file/d/17xtTYqSfzs6yuSRfySGXXoJk8uRfd8xe/view?usp=sharing)
+
+El video muestra el inicio de los servidores, la conexion de los
+clientes y el funcionamiento del videojuego.
+
