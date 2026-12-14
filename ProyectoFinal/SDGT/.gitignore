@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+
+# Archivos compilados
+*.class
+
+# Respaldos
+*.bak
+
+# Registros de ejecucion
+*.log
+*.lck
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Entornos de desarrollo
+.idea/
+.vscode/
+*.iml
+
+# Archivos generados del parche Registry
+registry_patch/classes/
+registry_patch/Registry-patched.jar

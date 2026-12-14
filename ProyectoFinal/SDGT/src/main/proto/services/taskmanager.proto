@@ -1,0 +1,75 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "service";
+option java_outer_classname = "TaskManagerProto";
+
+package services;
+
+import "google/protobuf/empty.proto";
+
+service TaskManager {
+
+    rpc createTask (CreateTaskRequest)
+        returns (TaskResponse) {}
+
+    rpc listTasks (google.protobuf.Empty)
+        returns (TaskListResponse) {}
+
+    rpc completeTask (TaskIdRequest)
+        returns (TaskResponse) {}
+
+    rpc deleteTask (TaskIdRequest)
+        returns (TaskResponse) {}
+}
+
+enum TaskPriority {
+    LOW = 0;
+    MEDIUM = 1;
+    HIGH = 2;
+}
+
+enum TaskStatus {
+    PENDING = 0;
+    COMPLETED = 1;
+}
+
+message Task {
+
+    string id = 1;
+    string title = 2;
+    string description = 3;
+    string responsible = 4;
+    TaskPriority priority = 5;
+    TaskStatus status = 6;
+    string createdAt = 7;
+}
+
+message CreateTaskRequest {
+
+    string title = 1;
+    string description = 2;
+    string responsible = 3;
+    TaskPriority priority = 4;
+}
+
+message TaskIdRequest {
+
+    string id = 1;
+}
+
+message TaskResponse {
+
+    bool isSuccess = 1;
+    Task task = 2;
+    string message = 3;
+    string error = 4;
+}
+
+message TaskListResponse {
+
+    bool isSuccess = 1;
+    repeated Task tasks = 2;
+    int32 total = 3;
+    string error = 4;
+}
