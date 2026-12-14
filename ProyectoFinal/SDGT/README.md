@@ -45,3 +45,16 @@ sus responsabilidades y relaciones.
 ### Documentación técnica
 
 [Consultar arquitectura técnica del sistema](docs/ARQUITECTURA.md)
+
+
+## Video demostrativo del proyecto SDGT
+
+El siguiente video presenta el funcionamiento del Sistema Distribuido de Gestión de Tareas mediante Java, gRPC y Registry.
+
+[Ver video demostrativo en Google Drive](https://drive.google.com/file/d/1eQDjxhJMGHyaeMfRBZgGqXL9zLIAeJ8v/view?usp=sharing)
+
+**Autor:** Juan Carlos Zhicay Pérez
+
+**Universidad:** Universidad Internacional del Ecuador (UIDE)
+
+**Asignatura:** Principios de Software Distribuido
